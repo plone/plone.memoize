@@ -3,11 +3,11 @@
 # See the inline comments on how to expand/tweak this configuration file
 [meta]
 template = "default"
-commit-id = "2.11.1"
+commit-id = "2.13.1"
 
 [pyproject]
 dependencies_ignores = "['zope.testing']"
 codespell_ignores = "whit"
 
 [tox]
-test_matrix = {"6.2" = ["3.14", "3.13", "3.12", "3.11", "3.10", "pypy3"]}
+test_matrix = {"6.3" = ["3.15", "3.14", "3.13", "3.12", "3.11", "pypy3"], "6.2" = ["*"]}
